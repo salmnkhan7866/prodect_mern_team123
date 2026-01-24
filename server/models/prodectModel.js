@@ -4,8 +4,8 @@ import mongoose from "mongoose";
 // Define the product schema as per requirements
 const productSchema = mongoose.Schema({
     name: {type : String, required: true},
-    quntity: {type : Number, required: true, max: 100, min : 1},
-    price: {type : Number, required: true}
+    quntity: {type : Number},
+    price: {type : Number}
 });
 
 // Create and Product model and store it in a constant variable
