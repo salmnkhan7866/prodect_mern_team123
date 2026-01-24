@@ -1,15 +1,26 @@
 
-import './App.css'
-import React from 'react'
+import { Toaster } from 'react-hot-toast';
+import { Route, BrowserRouter as Router, Routes } from 'react-router-dom';
+import './App.css';
+import Create from './components/add.jsx';
 
-import { Samplecount } from './components/sample1.jsx'
-import CafeMenu from './components/CafeMenu.jsx'
+
+
+
 function App() {
+  
   return (
-    <div>
-      <CafeMenu />
+    <div className='App'>
+
+      <Toaster />
+      <Router>
+  <Routes>
+    <Route path="/" element={<Create />} />
+  </Routes>
+</Router>
     </div>
+    
   )
 }
 
-export default App
+export default App;
